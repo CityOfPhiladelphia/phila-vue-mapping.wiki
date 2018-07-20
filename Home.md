@@ -22,6 +22,7 @@ Components:
 * [MeasureControl](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/MeasureControl)
 * [FullScreenMapToggleTab](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/FullScreenMapToggleTab)
 * [PngMarker](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/PngMarker)
+* [VectorMarker](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/VectorMarker)
 
 
 Cyclomedia:
