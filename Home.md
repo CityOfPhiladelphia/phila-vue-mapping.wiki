@@ -22,4 +22,10 @@ Components:
 
 
 Cyclomedia:
+
 * [Widget](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/CyclomediaWidget)
+
+
+Pictometry:
+
+* [Widget](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/PictometryWidget)
