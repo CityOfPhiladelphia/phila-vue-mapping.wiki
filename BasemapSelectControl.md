@@ -2,7 +2,7 @@
 
 ### BasemapSelectControl
 ![](https://s3.amazonaws.com/mapboard-images/MapPanel/BasemapSelectControl_01.JPG)
-![](https://s3.amazonaws.com/mapboard-images/MapPanel/BasemapSelectControl_03.JPG)
+![](https://s3.amazonaws.com/mapboard-images/MapPanel/BasemapSelectControl_02.JPG)
 
 Example:
 
