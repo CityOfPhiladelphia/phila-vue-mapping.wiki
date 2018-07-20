@@ -1,6 +1,6 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
 
-### BasemapToggleControl
+### PngMarker
 ![](https://s3.amazonaws.com/mapboard-images/Cyclomedia/SvgViewConeMarker.JPG)
 
 Example:
