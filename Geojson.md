@@ -1,0 +1,41 @@
+### [Back To Home](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
+
+### Leaflet/Geojson
+![](https://s3.amazonaws.com/mapboard-images/Leaflet/Geojson.JPG)
+
+Example:
+
+    <!-- non-reactive geojson features -->
+    <geojson v-for="geojsonFeature in geojsonFeatures"
+             v-if="shouldShowGeojson(geojsonFeature.key)"
+             :geojson="geojsonFeature.geojson"
+             :fillColor="geojsonFeature.fillColor"
+             :color="geojsonFeature.color"
+             :weight="geojsonFeature.weight"
+             :opacity="geojsonFeature.opacity"
+             :fillOpacity="geojsonFeature.fillOpacity"
+             :key="geojsonFeature.key"
+             :data="{
+               featureId: geojsonFeature.featureId,
+               tableId: geojsonFeature.tableId
+             }"
+     />
+
+     <!-- reactive geojson features -->
+     <geojson v-for="geojsonFeature in reactiveGeojsonFeatures"
+              v-if="shouldShowGeojson(geojsonFeature.key)"
+              @l-mouseover="handleMarkerMouseover"
+              @l-click="handleMarkerClick"
+              @l-mouseout="handleMarkerMouseout"
+              :geojson="geojsonFeature.geojson"
+              :fillColor="geojsonFeature.fillColor"
+              :color="geojsonFeature.color"
+              :weight="geojsonFeature.weight"
+              :opacity="geojsonFeature.opacity"
+              :fillOpacity="geojsonFeature.fillOpacity"
+              :key="geojsonFeature.key"
+              :data="{
+                featureId: geojsonFeature.featureId,
+                tableId: geojsonFeature.tableId
+              }"
+      />
