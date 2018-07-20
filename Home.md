@@ -17,6 +17,7 @@ Components:
 * [BasemapToggleControl](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/BasemapToggleControl)
 * [BasemapSelectControl](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/BasemapSelectControl)
 * [LegendControl](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/LegendControl)
+* [LocationControl](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/LocationControl)
 * [MeasureControl](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/MeasureControl)
 * [FullScreenMapToggleTab](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/FullScreenMapToggleTab)
 
