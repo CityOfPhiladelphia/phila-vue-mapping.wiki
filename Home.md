@@ -5,6 +5,7 @@
 This repo contains a set of components originally created within the MapBoard repo.  They have been moved here so that they can be imported into any project.
 
 Leaflet:
+
 * [CircleMarker](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/CircleMarker)
 
 
@@ -18,3 +19,7 @@ Components:
 * [LegendControl](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/LegendControl)
 * [MeasureControl](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/MeasureControl)
 * [FullScreenMapToggleTab](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/FullScreenMapToggleTab)
+
+
+Cyclomedia:
+* [Widget](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/CyclomediaWidget)
