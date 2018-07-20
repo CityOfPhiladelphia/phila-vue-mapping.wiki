@@ -1,6 +1,6 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
 
-### Leaflet/ControlCorner
+### Leaflet/EsriDynamicMapLayer
 ![](https://s3.amazonaws.com/mapboard-images/EsriLeaflet/EsriDynamicMapLayer.JPG)
 
 Example:
