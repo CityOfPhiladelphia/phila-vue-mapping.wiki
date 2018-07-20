@@ -3,6 +3,8 @@
 ### MeasureControl
 ![](https://s3.amazonaws.com/mapboard-images/MapPanel/MeasureControl.JPG)
 
+![](https://s3.amazonaws.com/mapboard-images/MapPanel/MeasureControl_02.JPG)
+
 Example:
 
     <div v-once
