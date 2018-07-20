@@ -26,6 +26,7 @@ Cyclomedia:
 
 * [Button](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/CyclomediaButton)
 * [Widget](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/CyclomediaWidget)
+* [RecordingCircle](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/CyclomediaRecordingCircle)
 
 
 Pictometry:
