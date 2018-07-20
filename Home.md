@@ -8,3 +8,4 @@ Components:
 
 * [AddressInput](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/AddressInput)
 * [AddressCandidateList](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/AddressCandidateList)
+* [OpacitySlider](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/OpacitySlider)
