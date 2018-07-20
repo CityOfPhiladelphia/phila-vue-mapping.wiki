@@ -9,6 +9,7 @@ Leaflet:
 * [CircleMarker](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/CircleMarker)
 * [ControlCorner](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/ControlCorner)
 * [Geojson](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/Geojson)
+* [Map](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/Map)
 
 
 Esri-Leaflet:
