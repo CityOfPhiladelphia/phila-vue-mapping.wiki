@@ -1,7 +1,7 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
 
 ### CircleMarker
-![](https://s3.amazonaws.com/mapboard-images/MapPanel/CircleMarker.JPG)
+![](https://s3.amazonaws.com/mapboard-images/Leaflet/CircleMarker.JPG)
 
 Example:
 
