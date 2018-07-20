@@ -16,6 +16,7 @@ Esri-Leaflet:
 
 * [EsriDynamicMapLayer](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/EsriDynamicMapLayer)
 * [EsriTiledMapLayer](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/EsriTiledMapLayer)
+* [EsriWebMap](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/EsriWebMap)
 
 
 Components:
