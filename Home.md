@@ -47,3 +47,6 @@ Pictometry:
 
 * [Button](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/PictometryButton)
 * [Widget](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/PictometryWidget)
+* [Layer](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/PictometryLayer)
+* [PngMarker](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/PictometryPngMarker)
+* [ViewCone](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/PictometryViewCone)
