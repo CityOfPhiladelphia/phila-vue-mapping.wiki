@@ -1,6 +1,6 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
 
-### Leaflet/EsriWebMap
+### EsriLeaflet/EsriWebMap
 ![](https://s3.amazonaws.com/mapboard-images/EsriLeaflet/EsriWebMap.JPG)
 
 Example:
