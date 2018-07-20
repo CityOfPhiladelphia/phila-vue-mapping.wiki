@@ -7,6 +7,7 @@ This repo contains a set of components originally created within the MapBoard re
 Leaflet:
 
 * [CircleMarker](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/CircleMarker)
+* [ControlCorner](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/ControlCorner)
 
 
 Components:
