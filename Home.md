@@ -7,3 +7,4 @@ This repo contains a set of components originally created within the MapBoard re
 Components:
 
 * [AddressInput](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/AddressInput)
+* [AddressCandidateList](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/AddressCandidateList)
