@@ -1,8 +1,8 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
 
 ### BasemapSelectControl
+![](https://s3.amazonaws.com/mapboard-images/MapPanel/BasemapSelectControl.JPG)
 ![](https://s3.amazonaws.com/mapboard-images/MapPanel/BasemapSelectControl_02.JPG)
-![](https://s3.amazonaws.com/mapboard-images/MapPanel/BasemapSelectControl_01.JPG)
 
 Example:
 
