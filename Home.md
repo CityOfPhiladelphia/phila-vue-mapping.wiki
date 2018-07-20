@@ -23,6 +23,7 @@ Components:
 
 Cyclomedia:
 
+* [Button](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/CyclomediaButton)
 * [Widget](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/CyclomediaWidget)
 
 
