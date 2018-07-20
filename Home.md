@@ -28,4 +28,5 @@ Cyclomedia:
 
 Pictometry:
 
+* [Button](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/PictometryButton)
 * [Widget](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/PictometryWidget)
