@@ -1,9 +1,25 @@
-### [Back To Home](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
+### [Back To phila-vue-mapping wiki Home](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
+### [Back To Mapboard Map Panel wiki](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Map-Panel)
 
 ### CircleMarker
+
+The CircleMarker component wraps a [leaflet CircleMarker](https://leafletjs.com/reference-1.3.4.html#circlemarker)
+with the Vue framework.
+
 ![](https://s3.amazonaws.com/mapboard-images/Leaflet/CircleMarker.JPG)
 
-Example:
+The props that can be passed to a CircleMarker are:
+* latlng
+* radius
+* fillColor
+* color
+* weight
+* opacity
+* fillOpacity
+* data
+* pane
+
+In a Vue Template, CircleMarker could be included as follows:
 
     <circle-marker v-for="circleMarker in circleMarkers"
                    @l-mouseover="handleMarkerMouseover"
@@ -22,3 +38,25 @@ Example:
                      tableId: circleMarker.tableId
                    }"
     />
+
+If using Mapboard, calling CircleMarkers as a feature of a Horizontal Table could be done as follows:
+
+    mapOverlay: {
+      marker: 'circle',
+      style: {
+        radius: 6,
+        fillColor: '#9400c6',
+        color: '#9400c6',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 1.0
+      },
+      hoverStyle: {
+        radius: 6,
+        fillColor: 'yellow',
+        color: '#009900',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 1.0
+      }
+    },
