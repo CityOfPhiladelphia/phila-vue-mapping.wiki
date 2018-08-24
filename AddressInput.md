@@ -1,5 +1,5 @@
-### [Back To phila-vue-mapping wiki Home](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
-### [Back To Mapboard Map Panel wiki](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Map-Panel)
+### [Back to phila-vue-mapping wiki Home](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
+### [Back to Mapboard Map Panel wiki](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Map-Panel)
 
 ### AddressInput
 
@@ -11,7 +11,7 @@ The props that can be passed to a phila-vue-mapping AddressInput are:
 * position
 * placeholder
 
-In a Vue Template, AddressInput could be included as follows::
+In a Vue Template, AddressInput could be included as follows:
 
     <div v-once>
       <AddressInput :position="this.addressInputPosition"
