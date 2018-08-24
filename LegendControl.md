@@ -24,7 +24,7 @@ In a Vue Template, LegendControl could be included as follows:
       />
     </div>
 
-If using Mapboard, a "legendControls" object can be added to the config.  It includes objects with the same names as topics, so that the legend appears when the corresponding topic is activated:
+If using Mapboard, a "legendControls" object can be added to the config.  It includes objects with options.  One of the options is "topics", which is a list of topics which will show this legend when the topic is activated:
 
     water: {
       options: {
