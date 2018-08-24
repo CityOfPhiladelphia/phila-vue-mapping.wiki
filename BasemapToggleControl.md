@@ -11,7 +11,7 @@ A BasemapToggleControl is a custom widget that can be added to a Leaflet map.
 The props that can be passed to a phila-vue-mapping AddressInput are:
 * position
 
-In a Vue Template, AddressInput could be included as follows:
+In a Vue Template, BasemapToggleControl could be included as follows:
 
     <div v-once>
       <basemap-toggle-control v-if="shouldShowImageryToggle"
