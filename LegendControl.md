@@ -1,10 +1,19 @@
-### [Back To Home](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
+### [Back to phila-vue-mapping wiki Home](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
+### [Back to Mapboard Map Panel wiki](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Map-Panel)
 
 ### LegendControl
+
+A LegendControl is a custom widget that can be added to a Leaflet map.
+
 ![](https://s3.amazonaws.com/mapboard-images/MapPanel/LegendControl_01.JPG)
 ![](https://s3.amazonaws.com/mapboard-images/MapPanel/LegendControl_02.JPG)
 
-Example:
+The props that can be passed to a phila-vue-mapping AddressInput are:
+* position
+* options
+* items
+
+In a Vue Template, LegendControl could be included as follows:
 
     <div v-once>
       <legend-control v-for="legendControl in Object.keys(legendControls)"
@@ -14,3 +23,20 @@ Example:
                       :items="legendControls[legendControl].data"
       />
     </div>
+
+If using Mapboard, a "legendControls" object can be added to the config.  It includes objects with the same names as topics, so that the legend appears when the corresponding topic is activated:
+
+    water: {
+      options: {
+        topics: ['water'],
+        showWithBaseMapOnly: false
+      },
+      data: {
+        'Roof': {
+          'background-color': '#FEFF7F',
+        },
+        'Other Impervious Surface': {
+          'background-color': '#F2DCFF',
+        }
+      }
+    },
