@@ -1,11 +1,17 @@
-### [Back To Home](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
+### [Back to phila-vue-mapping wiki Home](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
+### [Back to Mapboard Map Panel wiki](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Map-Panel)
 
 ### OpacitySlider
+
+An opacity slider sets the opacity of a DynamicMapLayer
+
 ![](https://s3.amazonaws.com/mapboard-images/MapPanel/MapOpacitySlider.JPG)
 
-Example:
+The component DynamicMapLayer.vue contains an opacitySlider within its template:
 
     <opacity-slider :layer="this.$leafletElement"
                     :position="'topleft'"
                     :initialOpacity="opacity"
     />
+
+As of now, if you are using Mapboard to create a site, there is no way to add "OpacitySlider" to the config.  They are entirely included in DynamicMapLayers.
