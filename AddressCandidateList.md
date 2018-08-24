@@ -20,3 +20,15 @@ In a Vue Template, AddressInput could be included as follows:
     <AddressCandidateList v-if="this.addressAutocompleteEnabled"
                           :position="this.addressInputPosition"
     />
+
+If using Mapboard, the phila-vue-mapping AddressCandidateList is not automatically included on the map.  If you want to change that, you can include the following object in your config:
+
+    addressInput: {
+      width: 415,
+      position: 'right',
+      autocompleteEnabled: true,
+      autocompleteMax: 15,
+      placeholder: 'Search for an address',
+    },
+
+Note - width and position actually do not affect the phila-vue-mapping addressInput or addressCandidateList, as the only position where the input works is the topleft, and the input should not be made too wide.  Those options are for the phila-vue-comps AddressInput which is controlled by the same object of the config.
