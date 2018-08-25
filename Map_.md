@@ -6,7 +6,7 @@
 The Map_ component wraps a [leaflet Map](https://leafletjs.com/reference-1.3.4.html#map)
 with the Vue framework.
 
-Note: it is called "Map_" instead of "Map" because the word map seemed to be a reserved word, and it could not be used as a component name
+Note: it is called "Map_" instead of "Map" because the word "map" seemed to be a reserved word, and it could not be used as a component name
 
 ![](https://s3.amazonaws.com/mapboard-images/Leaflet/Map.JPG)
 
