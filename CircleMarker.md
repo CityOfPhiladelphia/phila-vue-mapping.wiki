@@ -19,6 +19,8 @@ The props that can be passed to a CircleMarker are:
 * data
 * pane
 
+### Vue
+
 In a Vue Template, CircleMarker could be included as follows:
 
     <circle-marker v-for="circleMarker in circleMarkers"
@@ -38,6 +40,8 @@ In a Vue Template, CircleMarker could be included as follows:
                      tableId: circleMarker.tableId
                    }"
     />
+
+### Mapboard
 
 If using Mapboard, calling CircleMarkers as a feature of a Horizontal Table could be done as follows:
 
