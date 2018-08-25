@@ -11,13 +11,17 @@ The props that can be passed to a phila-vue-mapping AddressInput are:
 * position
 * placeholder
 
-In a Vue Template, AddressInput could be included as follows:
+### In a Vue template
+
+In a Vue template, AddressInput could be included as follows:
 
     <div v-once>
       <AddressInput :position="this.addressInputPosition"
                     :placeholder="this.addressInputPlaceholder"
       />
     </div>
+
+### In a Mapboard config file
 
 If using Mapboard, the phila-vue-mapping AddressInput is automatically included on the map.  The default placeholder is "Search the map".  If you want to change that, you can include the following object in your config:
 

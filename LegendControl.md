@@ -13,7 +13,9 @@ The props that can be passed to a phila-vue-mapping AddressInput are:
 * options
 * items
 
-In a Vue Template, LegendControl could be included as follows:
+### In a Vue template
+
+In a Vue template, LegendControl could be included as follows:
 
     <div v-once>
       <legend-control v-for="legendControl in Object.keys(legendControls)"
@@ -23,6 +25,8 @@ In a Vue Template, LegendControl could be included as follows:
                       :items="legendControls[legendControl].data"
       />
     </div>
+
+### In a Mapboard config file
 
 If using Mapboard, a "legendControls" object can be added to the config.  It includes objects with options.  One of the options is "topics", which is a list of topics which will show this legend when the topic is activated:
 

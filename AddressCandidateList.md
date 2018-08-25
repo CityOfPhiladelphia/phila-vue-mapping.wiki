@@ -10,7 +10,9 @@ A phila-vue-mapping AddressInput is a custom widget that can be added to a Leafl
 The props that can be passed to a phila-vue-mapping AddressInput are:
 * position
 
-In a Vue Template, AddressInput could be included as follows:
+### In a Vue template
+
+In a Vue template, AddressInput could be included as follows:
 
     <div v-once>
       <AddressInput :position="this.addressInputPosition"
@@ -20,6 +22,8 @@ In a Vue Template, AddressInput could be included as follows:
     <AddressCandidateList v-if="this.addressAutocompleteEnabled"
                           :position="this.addressInputPosition"
     />
+
+### In a Mapboard config file
 
 If using Mapboard, the phila-vue-mapping AddressCandidateList is not automatically included on the map.  If you want to change that, you can include the following object in your config:
 
