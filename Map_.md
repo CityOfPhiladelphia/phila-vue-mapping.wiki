@@ -1,4 +1,4 @@
-## [Back to phila-vue-mapping wiki Home](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
+### [Back to phila-vue-mapping wiki Home](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
 ### [Back to Mapboard Map Panel wiki](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Map-Panel)
 
 ### Leaflet/Map
@@ -15,7 +15,9 @@ The props that can be passed to a Map are:
 * minZoom
 * maxZoom
 
-Example:
+### In a Vue template
+
+In a Vue template, Map could be included as follows:
 
     <map_ :class="{ 'mb-map-with-widget': this.$store.state.cyclomedia.active || this.$store.state.pictometry.active }"
           id="map-tag"

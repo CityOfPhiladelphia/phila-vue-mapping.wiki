@@ -21,7 +21,7 @@ The props that can be passed to a CircleMarker are:
 
 ### In a Vue template
 
-In a Vue T\template, CircleMarker could be included as follows:
+In a Vue template, CircleMarker could be included as follows:
 
     <circle-marker v-for="circleMarker in circleMarkers"
                    @l-mouseover="handleMarkerMouseover"

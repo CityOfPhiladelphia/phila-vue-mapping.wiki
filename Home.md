@@ -6,10 +6,10 @@ This repo contains a set of components originally created within the MapBoard re
 
 Leaflet:
 
+* [Map_](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/Map_)
 * [CircleMarker](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/CircleMarker)
 * [ControlCorner](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/ControlCorner)
 * [Geojson](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/Geojson)
-* [Map](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/Map)
 * [PopUp](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/PopUp)
 
 
