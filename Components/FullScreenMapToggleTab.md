@@ -1,7 +1,10 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
 
 ### FullScreenMapToggleTab
-![](https://s3.amazonaws.com/mapboard-images/MapPanel/FullScreenMapToggleTab.JPG)
+
+Used to close the topics temporarily.
+
+![](https://s3.amazonaws.com/mapboard-images/MapPanel/Toggles.JPG)
 
 Example:
 
