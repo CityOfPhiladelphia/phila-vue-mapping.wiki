@@ -1,16 +1,16 @@
-### [Back To Home](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
+### [Back to phila-vue-mapping wiki Home](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
+### [Back to Mapboard Map Panel wiki](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Map-Panel)
 
 ### Pictometry/Widget
 ![](https://s3.amazonaws.com/mapboard-images/Pictometry/Widget.JPG)
 
-Example:
+### In a Vue template
 
-MapPanel:
+MapPanel.vue:
 
     <slot class='widget-slot' name="pictWidget" />
 
-
-MapBoard:
+Mapboard.vue:
 
     <pictometry-widget v-if="this.shouldLoadPictometryWidget"
                        slot="pictWidget"
@@ -41,3 +41,9 @@ MapBoard:
                  :hFov="cycloHFov"
       />
     </pictometry-widget>
+
+### In a Mapboard config file
+
+    pictometry: {
+      enabled: true,
+    },
