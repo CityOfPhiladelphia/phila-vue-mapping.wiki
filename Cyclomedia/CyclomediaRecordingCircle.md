@@ -16,3 +16,11 @@
                                  :weight="1"
                                  @l-click="handleCyclomediaRecordingClick"
     />
+
+### In a Mapboard config file
+
+    cyclomedia: {
+      enabled: true,
+      measurementAllowed: false,
+      popoutAble: true,
+    },

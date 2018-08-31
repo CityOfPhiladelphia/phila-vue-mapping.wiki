@@ -1,9 +1,10 @@
-### [Back To Home](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
+### [Back to phila-vue-mapping wiki Home](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
+### [Back to Mapboard Map Panel wiki](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Map-Panel)
 
 ### Pictometry/PngMarker
 ![](https://s3.amazonaws.com/mapboard-images/Pictometry/PictometryPngAndViewCone.JPG)
 
-Example:
+### In a Vue template
 
     <png-marker v-if="this.cyclomediaActive && this.pictometryActive"
                 :latlng="cycloLatlng"
@@ -13,3 +14,9 @@ Example:
                 :offsetX="-2"
                 :offsetY="-2"
     />
+
+### In a Mapboard config file
+
+    pictometry: {
+      enabled: true,
+    },

@@ -12,3 +12,11 @@
                           :rotationAngle="cycloRotationAngle"
                           :hFov="cycloHFov"
     />
+
+### In a Mapboard config file
+
+    cyclomedia: {
+      enabled: true,
+      measurementAllowed: false,
+      popoutAble: true,
+    },
