@@ -6,11 +6,18 @@
 
 ### In a Vue template
 
-    <view-cone v-if="this.cyclomediaActive && this.pictometryActive"
-               :latlng="cycloLatlng"
-               :rotationAngle="cycloRotationAngle"
-               :hFov="cycloHFov"
-    />
+    <pictometry-widget v-if="this.shouldLoadPictometryWidget"
+                       slot="pictWidget"
+                       v-show="pictometryActive"
+                       :apiKey="this.ak"
+                       :secretKey="this.sk"
+    >
+      <view-cone v-if="this.cyclomediaActive && this.pictometryActive"
+                 :latlng="cycloLatlng"
+                 :rotationAngle="cycloRotationAngle"
+                 :hFov="cycloHFov"
+      />
+    </pictometry-widget>
 
 ### In a Mapboard config file
 

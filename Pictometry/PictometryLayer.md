@@ -6,7 +6,14 @@
 
 ### In a Vue template
 
-    <layer v-if="this.pictometryActive" />
+    <pictometry-widget v-if="this.shouldLoadPictometryWidget"
+                       slot="pictWidget"
+                       v-show="pictometryActive"
+                       :apiKey="this.ak"
+                       :secretKey="this.sk"
+    >
+      <layer v-if="this.pictometryActive" />
+    </pictometry-widget>
 
 ### In a Mapboard config file
 

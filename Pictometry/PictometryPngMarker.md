@@ -6,14 +6,21 @@
 
 ### In a Vue template
 
-    <png-marker v-if="this.cyclomediaActive && this.pictometryActive"
-                :latlng="cycloLatlng"
-                :icon="'camera2.png'"
-                :height="20"
-                :width="30"
-                :offsetX="-2"
-                :offsetY="-2"
-    />
+    <pictometry-widget v-if="this.shouldLoadPictometryWidget"
+                       slot="pictWidget"
+                       v-show="pictometryActive"
+                       :apiKey="this.ak"
+                       :secretKey="this.sk"
+    >
+      <png-marker v-if="this.cyclomediaActive && this.pictometryActive"
+                  :latlng="cycloLatlng"
+                  :icon="'camera2.png'"
+                  :height="20"
+                  :width="30"
+                  :offsetX="-2"
+                  :offsetY="-2"
+      />
+    </pictometry-widget>
 
 ### In a Mapboard config file
 
