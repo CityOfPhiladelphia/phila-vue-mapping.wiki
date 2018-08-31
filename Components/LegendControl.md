@@ -9,22 +9,29 @@ A LegendControl is a custom widget that can be added to a Leaflet map.
 ![](https://s3.amazonaws.com/mapboard-images/MapPanel/LegendControl_02.JPG)
 
 The props that can be passed to a phila-vue-mapping AddressInput are:
-* position
-* options
-* items
+
+|prop|description or example|
+|---|---|
+|position||
+|options||
+|items||
 
 ### In a Vue template
 
-In a Vue template, LegendControl could be included as follows:
+the `<legend-control>` tag is put inside a `<map_>` tag:
 
-    <div v-once>
-      <legend-control v-for="legendControl in Object.keys(legendControls)"
-                      :key="legendControl"
-                      :position="'bottomleft'"
-                      :options="legendControls[legendControl].options"
-                      :items="legendControls[legendControl].data"
-      />
-    </div>
+    <map_>
+      ...
+      <div v-once>
+        <legend-control v-for="legendControl in Object.keys(legendControls)"
+                        :key="legendControl"
+                        :position="'bottomleft'"
+                        :options="legendControls[legendControl].options"
+                        :items="legendControls[legendControl].data"
+        />
+      </div>
+      ...
+    </map_>
 
 ### In a Mapboard config file
 
