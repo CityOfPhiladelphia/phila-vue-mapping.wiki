@@ -1,4 +1,5 @@
-### [Back To Home](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
+### [Back to phila-vue-mapping wiki Home](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
+### [Back to Mapboard Map Panel wiki](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Map-Panel)
 
 ### Leaflet/ControlCorner
 
@@ -17,7 +18,7 @@ Mapboard uses control corners to place controls in locations called:
 ![](https://s3.amazonaws.com/mapboard-images/Leaflet/ControlCorner.JPG)
 
 
-Example:
+### In a Vue template
 
     <control-corner :vSide="'top'"
                     :hSide="'almostright'"
