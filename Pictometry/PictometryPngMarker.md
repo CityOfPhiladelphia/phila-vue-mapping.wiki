@@ -1,7 +1,7 @@
 ### [Back to phila-vue-mapping wiki Home](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
 ### [Back to Mapboard Map Panel wiki](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Map-Panel)
 
-### Pictometry/PngMarker
+### pictometry/PngMarker
 
 Note: This page is for documenting phila-vue-mapping's pictometry/PngMarker.vue, which is for adding a PngMarker to a pictometry widget.
 
