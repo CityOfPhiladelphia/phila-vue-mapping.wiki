@@ -1,9 +1,10 @@
-### [Back To Home](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
+### [Back to phila-vue-mapping wiki Home](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
+### [Back to Mapboard Map Panel wiki](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Map-Panel)
 
 ### Leaflet/EsriTiledMapLayer
 ![](https://s3.amazonaws.com/mapboard-images/Leaflet/Map.JPG)
 
-Example:
+### In a Vue template
 
     <!-- basemaps -->
     <esri-tiled-map-layer v-for="(basemap, key) in this.$config.map.basemaps"
@@ -22,3 +23,27 @@ Example:
                           :zIndex="tiledLayer.zIndex"
                           :attribution="tiledLayer.attribution"
     />
+
+### In a Mapboard config file
+
+    tiledLayers: {
+      cityBasemapLabels: {
+        // type: 'labels',
+        url: '//tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityBasemap_Labels/MapServer',
+        zIndex: '3',
+      },
+      dorBasemapLabels: {
+        // type: 'labels',
+        url: '//tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/DORBasemap_Labels/MapServer',
+        zIndex: '3',
+      },
+      imageryBasemapLabels: {
+        url: '//tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_Labels/MapServer',
+        zIndex: '3',
+        attribution: 'overwrite',
+        // attribution: ' ',
+      },
+      parcels: {
+        url: '//tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/PWDParcel_ImageryOverlay/MapServer/',
+        zIndex: '2',
+      },
