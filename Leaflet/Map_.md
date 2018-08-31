@@ -11,11 +11,13 @@ Note: it is called "Map_" instead of "Map" because the word "map" seemed to be a
 ![](https://s3.amazonaws.com/mapboard-images/Leaflet/Map.JPG)
 
 The props that can be passed to a Map are:
-* center
-* zoom
-* zoomControlPosition
-* minZoom
-* maxZoom
+|prop|definition|
+|---|---|
+|center||
+|zoom||
+|zoomControlPosition||
+|minZoom||
+|maxZoom||
 
 ### In a Vue script
 
