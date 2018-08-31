@@ -6,8 +6,12 @@
 
 ### In a Vue template
 
-    <vector-marker v-for="(marker, index) in markers"
-                   :latlng="marker.latlng"
-                   :key="marker.key"
-                   :markerColor="marker.color"
-    />
+The `<vector-marker>` tag is put inside a `<map_>` tag:
+
+    <map_>
+      <vector-marker v-for="(marker, index) in markers"
+                     :latlng="marker.latlng"
+                     :key="marker.key"
+                     :markerColor="marker.color"
+      />
+    </map_>
