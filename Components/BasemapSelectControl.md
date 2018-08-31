@@ -16,7 +16,7 @@ prop|description or example|
 
 ### In a Vue template
 
-The `<basemap-toggle-control>` tag is put inside a `<map_>` tag:
+The `<basemap-select-control>` tag is put inside a `<map_>` tag:
 
     <map_>
       ...
