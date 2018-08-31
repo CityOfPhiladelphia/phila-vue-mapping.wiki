@@ -17,7 +17,6 @@ Mapboard uses control corners to place controls in locations called:
 
 ![](https://s3.amazonaws.com/mapboard-images/Leaflet/ControlCorner.JPG)
 
-
 ### In a Vue template
 
 The `<control-corner>` tag is put inside a `<map_>` tag:
