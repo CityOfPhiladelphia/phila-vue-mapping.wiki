@@ -2,41 +2,50 @@
 ### [Back to Mapboard Map Panel wiki](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Map-Panel)
 
 ### Leaflet/Geojson
+
+Geojson wraps a [Leaflet GeoJSON](https://leafletjs.com/reference-1.3.4.html#geojson) element in a Vue component.
+
 ![](https://s3.amazonaws.com/mapboard-images/Leaflet/Geojson.JPG)
 
 ### In a Vue template
 
-    <!-- non-reactive geojson features -->
-    <geojson v-for="geojsonFeature in geojsonFeatures"
-             v-if="shouldShowGeojson(geojsonFeature.key)"
-             :geojson="geojsonFeature.geojson"
-             :fillColor="geojsonFeature.fillColor"
-             :color="geojsonFeature.color"
-             :weight="geojsonFeature.weight"
-             :opacity="geojsonFeature.opacity"
-             :fillOpacity="geojsonFeature.fillOpacity"
-             :key="geojsonFeature.key"
-             :data="{
-               featureId: geojsonFeature.featureId,
-               tableId: geojsonFeature.tableId
-             }"
-     />
+The `<geojson>` tag is put inside a `<map_>` tag:
 
-     <!-- reactive geojson features -->
-     <geojson v-for="geojsonFeature in reactiveGeojsonFeatures"
-              v-if="shouldShowGeojson(geojsonFeature.key)"
-              @l-mouseover="handleMarkerMouseover"
-              @l-click="handleMarkerClick"
-              @l-mouseout="handleMarkerMouseout"
-              :geojson="geojsonFeature.geojson"
-              :fillColor="geojsonFeature.fillColor"
-              :color="geojsonFeature.color"
-              :weight="geojsonFeature.weight"
-              :opacity="geojsonFeature.opacity"
-              :fillOpacity="geojsonFeature.fillOpacity"
-              :key="geojsonFeature.key"
-              :data="{
-                featureId: geojsonFeature.featureId,
-                tableId: geojsonFeature.tableId
-              }"
+    <map_>
+      ...
+      <!-- non-reactive geojson features -->
+      <geojson v-for="geojsonFeature in geojsonFeatures"
+               v-if="shouldShowGeojson(geojsonFeature.key)"
+               :geojson="geojsonFeature.geojson"
+               :fillColor="geojsonFeature.fillColor"
+               :color="geojsonFeature.color"
+               :weight="geojsonFeature.weight"
+               :opacity="geojsonFeature.opacity"
+               :fillOpacity="geojsonFeature.fillOpacity"
+               :key="geojsonFeature.key"
+               :data="{
+                 featureId: geojsonFeature.featureId,
+                 tableId: geojsonFeature.tableId
+               }"
       />
+
+      <!-- reactive geojson features -->
+      <geojson v-for="geojsonFeature in reactiveGeojsonFeatures"
+               v-if="shouldShowGeojson(geojsonFeature.key)"
+               @l-mouseover="handleMarkerMouseover"
+               @l-click="handleMarkerClick"
+               @l-mouseout="handleMarkerMouseout"
+               :geojson="geojsonFeature.geojson"
+               :fillColor="geojsonFeature.fillColor"
+               :color="geojsonFeature.color"
+               :weight="geojsonFeature.weight"
+               :opacity="geojsonFeature.opacity"
+               :fillOpacity="geojsonFeature.fillOpacity"
+               :key="geojsonFeature.key"
+               :data="{
+                 featureId: geojsonFeature.featureId,
+                 tableId: geojsonFeature.tableId
+               }"
+      />
+      ...
+    </map_>
