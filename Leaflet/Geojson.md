@@ -1,9 +1,10 @@
-### [Back To Home](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
+### [Back to phila-vue-mapping wiki Home](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
+### [Back to Mapboard Map Panel wiki](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Map-Panel)
 
 ### Leaflet/Geojson
 ![](https://s3.amazonaws.com/mapboard-images/Leaflet/Geojson.JPG)
 
-Example:
+### In a Vue template
 
     <!-- non-reactive geojson features -->
     <geojson v-for="geojsonFeature in geojsonFeatures"
