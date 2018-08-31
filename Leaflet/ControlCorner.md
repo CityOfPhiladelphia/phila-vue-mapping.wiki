@@ -20,6 +20,8 @@ Mapboard uses control corners to place controls in locations called:
 
 ### In a Vue template
 
+The `<control-corner>` tag is put inside a `<map_>` tag:
+
     <control-corner :vSide="'top'"
                     :hSide="'almostright'"
     >
