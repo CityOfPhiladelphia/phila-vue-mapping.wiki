@@ -15,4 +15,5 @@ The `<full-screen-map-toggle-tab>` tag is put inside the `<div>` with id 'map-pa
          :class="this.mapPanelContainerClass"
     >
       <full-screen-map-toggle-tab v-once />
-      <map_ ...
+      <map_>
+        ...
