@@ -13,13 +13,17 @@ The props that can be passed to a phila-vue-mapping AddressInput are:
 
 ### In a Vue template
 
-In a Vue template, AddressInput could be included as follows:
+In a Vue template, the `<AddressInput>` tag is put inside a `<map_>` tag::
 
-    <div v-once>
-      <AddressInput :position="this.addressInputPosition"
-                    :placeholder="this.addressInputPlaceholder"
-      />
-    </div>
+    <map_>
+      ...
+      <div v-once>
+        <address-input :position="this.addressInputPosition"
+                       :placeholder="this.addressInputPlaceholder"
+        />
+      </div>
+      ...
+    </map_>
 
 ### In a Mapboard config file
 
