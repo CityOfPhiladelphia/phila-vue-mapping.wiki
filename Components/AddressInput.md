@@ -13,7 +13,7 @@ The props that can be passed to a phila-vue-mapping AddressInput are:
 
 ### In a Vue template
 
-The `<AddressInput>` tag is put inside a `<map_>` tag::
+The `<address-input>` tag is put inside a `<map_>` tag:
 
     <map_>
       ...
