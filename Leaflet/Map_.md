@@ -12,13 +12,13 @@ Note: it is called "Map_" instead of "Map" because the word "map" seemed to be a
 
 The props that can be passed to a Map are:
 
-|prop|definition|
+|prop|description or example|
 |---|---|
-|center||
-|zoom||
-|zoomControlPosition||
-|minZoom||
-|maxZoom||
+|center|[-75.163471, 39.953338]|
+|zoom|the initial zoom|
+|zoomControlPosition|'bottomleft'|
+|minZoom|11|
+|maxZoom|22|
 
 ### In a Vue script
 
