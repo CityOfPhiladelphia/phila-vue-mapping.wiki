@@ -22,12 +22,16 @@ Mapboard uses control corners to place controls in locations called:
 
 The `<control-corner>` tag is put inside a `<map_>` tag:
 
-    <control-corner :vSide="'top'"
-                    :hSide="'almostright'"
-    >
-    </control-corner>
+    <map_>
+      ...
+      <control-corner :vSide="'top'"
+                      :hSide="'almostright'"
+      >
+      </control-corner>
 
-    <control-corner :vSide="'top'"
-                    :hSide="'almostleft'"
-    >
-    </control-corner>
+      <control-corner :vSide="'top'"
+                      :hSide="'almostleft'"
+      >
+      </control-corner>
+      ...
+    </map_>
