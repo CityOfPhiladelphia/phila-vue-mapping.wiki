@@ -6,7 +6,7 @@
 
 ### In a Vue template
 
-The `<png-marker>` tag is put inside a 'map_' tag:
+The `<png-marker>` tag is put inside a `<map_>` tag:
 
     <map_>
       <!-- marker using a png and ablility to rotate it -->
