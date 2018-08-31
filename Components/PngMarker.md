@@ -6,9 +6,13 @@
 
 ### In a Vue template
 
-    <!-- marker using a png and ablility to rotate it -->
-    <png-marker v-if="this.cyclomediaActive"
-                :icon="'../../src/assets/camera.png'"
-                :latlng="cycloLatlng"
-                :rotationAngle="cycloRotationAngle"
-    />
+The `<png-marker>` tag is put inside a 'map_' tag:
+
+    <map_>
+      <!-- marker using a png and ablility to rotate it -->
+      <png-marker v-if="this.cyclomediaActive"
+                  :icon="'images/camera.png'"
+                  :latlng="cycloLatlng"
+                  :rotationAngle="cycloRotationAngle"
+      />
+    </map_>
