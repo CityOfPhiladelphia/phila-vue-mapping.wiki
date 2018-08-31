@@ -9,7 +9,7 @@ Used to close the topics temporarily.
 
 ### In a Vue template
 
-The <full-screen-map-toggle-tab> tag is put inside the div with id 'map-panel-container', but outside the 'map_' tag:
+The `<full-screen-map-toggle-tab>` tag is put inside the div with id 'map-panel-container', but outside the 'map_' tag:
 
     <div id="map-panel-container"
          :class="this.mapPanelContainerClass"
