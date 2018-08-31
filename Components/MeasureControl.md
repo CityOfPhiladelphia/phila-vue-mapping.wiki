@@ -2,7 +2,7 @@
 
 ### MeasureControl
 
-The MeasureControl is from [Github](https://github.com/CityOfPhiladelphia/leaflet-measure).
+The MeasureControl is from [this Github project](https://github.com/CityOfPhiladelphia/leaflet-measure).
 
 ![](https://s3.amazonaws.com/mapboard-images/MapPanel/MeasureControl.JPG)
 
