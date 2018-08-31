@@ -9,7 +9,7 @@ An opacity slider sets the opacity of a DynamicMapLayer
 
 ### In a Vue template
 
-The component DynamicMapLayer.vue contains an opacitySlider within its template:
+The phila-vue-mapping component [EsriDynamicMapLayer](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/EsriDynamicMapLayer) contains an `<opacity-slider>` tag within its template:
 
     <opacity-slider :layer="this.$leafletElement"
                     :position="'topleft'"
