@@ -1,8 +1,26 @@
-# Welcome to the phila-vue-mapping wiki!
+# Welcome to the phila-vue-mapping (pvm) wiki!
 
-## What is phila-vue-mapping?
+## What is phila-vue-mapping (pvm)?
 
-This repo contains a set of components originally created within the MapBoard repo.  They have been moved here so that they can be imported into any project.
+phila-vue-mapping (pvm) is a library of vue components which can be used in any vue project.  Many of these components wrap specific objects from Leaflet and Esri-Leaflet so that they can be used with vue.
+
+pvm is basically just a bunch of unrelated .vue files. It also includes:
+
+* main.js – imports and exports all of the .vue files
+* store.js – creates and exports an object called ‘store’ which has some functions for using and storing data for the components
+* A util folder with 2 files specific to tasks:
+  * svg-icon.js
+  * triangle-icon.js
+  * unique-id.js
+
+In a project that USES pvm, you would:
+* In package.json add the dependency "@cityofphiladelphia/phila-vue-mapping": "1.0.7", or in index.html add:
+
+    <script src=“//unpkg.com/@cityofphiladelphia/phila-vue-mapping@1.0.7/dist/phila-vue-mapping.js></script>
+
+* Initiate the Vue instance and Vuex store, import the phila-vue-mapping package, and use individual .vue components from it
+
+## Components
 
 Leaflet:
 
@@ -53,4 +71,4 @@ Pictometry:
 
 ## The Store
 
-Instructions for using the PVM Store are [here](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/Store)
+Instructions for using the pvm Store are [here](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/Store)
