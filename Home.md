@@ -4,7 +4,7 @@
 
 phila-vue-mapping (pvm) is a library of vue components which can be used in any vue project.  Many of these components wrap specific objects from Leaflet and Esri-Leaflet so that they can be used with vue.
 
-pvm is basically just a bunch of unrelated .vue files. It also includes:
+pvm does not run code to initiate a Vue instance or Vuex store.  It is basically just a bunch of unrelated .vue files. It also includes:
 
 * main.js – imports and exports all of the .vue files
 * store.js – creates and exports an object called ‘store’ which has some functions for using and storing data for the components
@@ -14,6 +14,7 @@ pvm is basically just a bunch of unrelated .vue files. It also includes:
   * unique-id.js
 
 In a project that USES pvm, you would:
+
 * In package.json add the dependency "@cityofphiladelphia/phila-vue-mapping": "1.0.7", or in index.html add:
 
     <script src=“//unpkg.com/@cityofphiladelphia/phila-vue-mapping@1.0.7/dist/phila-vue-mapping.js></script>
