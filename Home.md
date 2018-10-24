@@ -17,7 +17,7 @@ In a project that USES pvm, you would:
 
 * In package.json add the dependency "@cityofphiladelphia/phila-vue-mapping": "1.0.7", or in index.html add:
 
-    <script src=“//unpkg.com/@cityofphiladelphia/phila-vue-mapping@1.0.7/dist/phila-vue-mapping.js></script>
+        <script src=“//unpkg.com/@cityofphiladelphia/phila-vue-mapping@1.0.7/dist/phila-vue-mapping.js></script>
 
 * Initiate the Vue instance and Vuex store, import the phila-vue-mapping package, and use individual .vue components from it
 
