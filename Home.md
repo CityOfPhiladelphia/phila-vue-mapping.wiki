@@ -50,3 +50,7 @@ Pictometry:
 * [Layer](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/PictometryLayer)
 * [PngMarker](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/PictometryPngMarker)
 * [ViewCone](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/PictometryViewCone)
+
+## The Store
+
+Instructions for using the PVM Store are [here](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/Store)
