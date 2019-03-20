@@ -2,9 +2,27 @@
 
 ## Forked Dependencies
 
-* [L.esri.WebMap](https://github.com/CityOfPhiladelphia/L.esri.WebMap)
-* [esri-leaflet-vector](https://github.com/CityOfPhiladelphia/esri-leaflet-vector)
-* [leaflet-omnivore](https://github.com/CityOfPhiladelphia/leaflet-omnivore)
+There are many packages we use to make phila-vue-mapping work, but for one of a number of reasons,
+there is no released version of the package that works any more.
+
+The reasons this might have happened include:
+
+* We needed to make a tiny adjustment to make the package work with phila-vue-mapping
+* We needed much more functionality than the package provided
+* The package was not updated, and it or its dependencies became problems
+
+Because we forked the repos, we could not do our own npm release (it does not allow releases of forks).
+
+We therefore put the latest commits we make directly into package.json files so that we can incorporate our changes.
+
+These packages include:
+
 * [esri-leaflet-legend](https://github.com/CityOfPhiladelphia/esri-leaflet-legend)
 * [leaflet-measure](https://github.com/CityOfPhiladelphia/leaflet-measure)
 * [leaflet-vector-icon](https://github.com/CityOfPhiladelphia/leaflet-vector-icon)
+* [L.esri.WebMap](https://github.com/CityOfPhiladelphia/L.esri.WebMap)
+
+The next ones are dependencies of [L.esri.WebMap](https://github.com/CityOfPhiladelphia/L.esri.WebMap):
+
+* [esri-leaflet-vector](https://github.com/CityOfPhiladelphia/esri-leaflet-vector)
+* [leaflet-omnivore](https://github.com/CityOfPhiladelphia/leaflet-omnivore)
