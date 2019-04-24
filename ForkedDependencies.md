@@ -21,6 +21,7 @@ These packages include:
 * [leaflet-measure](https://github.com/CityOfPhiladelphia/leaflet-measure)
 * [leaflet-vector-icon](https://github.com/CityOfPhiladelphia/leaflet-vector-icon)
 * [L.esri.WebMap](https://github.com/CityOfPhiladelphia/L.esri.WebMap)
+* [Leaflet.PointInPolygon](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/ForkedDependencies)
 
 The next ones are dependencies of [L.esri.WebMap](https://github.com/CityOfPhiladelphia/L.esri.WebMap):
 
