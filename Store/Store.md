@@ -1,5 +1,7 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
 
+* [StoreMap](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/StoreMap)
+
 ## merging stores
 
 Since phila-vue-mapping is not a vue instance itself, it never runs the code to create a Vuex store itself:
