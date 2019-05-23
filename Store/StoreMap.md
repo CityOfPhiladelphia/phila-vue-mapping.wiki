@@ -4,14 +4,16 @@
 
 |parameter|sub-parameter|description or example|
 |---|---|---|
-|basemap|"pwd"||
+|basemap||"pwd"|
 |bounds|||
+||_northEast||
+||_southWest||
 |boundsBasedOnShape|||
 |center|||
 |filters|||
 |imageOverlay|||
 |imageOverlayOpacity|||
-|imagery|"imagery2018"||
+|imagery||"imagery2018"|
 |location|||
 ||lat||
 ||lng||
