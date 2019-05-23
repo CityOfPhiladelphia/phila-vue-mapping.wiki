@@ -1,6 +1,6 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
 
-* [StoreMap](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/StoreMap)
+* [Store Map](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/StoreMap)
 
 ## merging stores
 
