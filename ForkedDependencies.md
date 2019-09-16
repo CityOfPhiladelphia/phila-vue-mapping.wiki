@@ -22,6 +22,7 @@ These packages include:
 * [leaflet-vector-icon](https://github.com/CityOfPhiladelphia/leaflet-vector-icon)
 * [L.esri.WebMap](https://github.com/CityOfPhiladelphia/L.esri.WebMap)
 * [Leaflet.PointInPolygon](https://github.com/CityOfPhiladelphia/Leaflet.PointInPolygon)
+* [SDLeafletDraw](https://github.com/CityOfPhiladelphia/SDLeafletDraw)
 
 The next ones are dependencies of [L.esri.WebMap](https://github.com/CityOfPhiladelphia/L.esri.WebMap):
 
