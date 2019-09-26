@@ -8,7 +8,7 @@ A BasemapSelectControl is a custom widget that can be added to a Leaflet map.
 ![](https://s3.amazonaws.com/mapboard-images/MapPanel/BasemapSelectControl.JPG)
 ![](https://s3.amazonaws.com/mapboard-images/MapPanel/BasemapSelectControl_02.JPG)
 
-The props that can be passed to a phila-vue-mapping AddressInput are:
+The props that can be passed to a phila-vue-mapping BasemapSelectControl are:
 
 prop|description or example|
 |---|---|

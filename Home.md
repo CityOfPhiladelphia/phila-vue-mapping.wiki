@@ -41,8 +41,8 @@ Esri-Leaflet:
 
 Components:
 
-* [AddressInput](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/AddressInput)
-* [AddressCandidateList](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/AddressCandidateList)
+* [MapAddressInput](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/MapAddressInput)
+* [MapAddressCandidateList](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/MapAddressCandidateList)
 * [OpacitySlider](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/OpacitySlider)
 * [BasemapToggleControl](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/BasemapToggleControl)
 * [BasemapSelectControl](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/BasemapSelectControl)
