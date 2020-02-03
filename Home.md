@@ -1,6 +1,6 @@
 # Welcome to the phila-vue-mapping (pvm) wiki!
 
-## What is phila-vue-mapping ([@philly/vue-mapping](https://www.npmjs.com/package/@philly/vue-mapping) in [npmjs.com](https://npmjs.com))?
+## What is phila-vue-mapping ([@phila/vue-mapping](https://www.npmjs.com/package/@phila/vue-mapping) in [npmjs.com](https://npmjs.com))?
 
 phila-vue-mapping (pvm) is a library of vue components which can be used in any vue project.  Many of these components wrap specific objects from Leaflet and Esri-Leaflet so that they can be used with vue.
 
