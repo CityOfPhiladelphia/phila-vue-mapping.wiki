@@ -15,11 +15,11 @@ pvm does not run code to initiate a Vue instance or Vuex store.  It is basically
 
 In a project that USES pvm, you would:
 
-* In package.json add the dependency "@philly/vue-mapping": "1.0.19", or in index.html add:
+* In package.json add the dependency "@phila/vue-mapping": "2.0.5", or in index.html add:
 
-        <script src=“//unpkg.com/@philly/vue-mapping@1.0.19/dist/phila-vue-mapping.js></script>
+        <script src=“//unpkg.com/@phila/vue-mapping@2.0.5/dist/phila-vue-mapping.js></script>
 
-* Initiate the Vue instance and Vuex store, import the @philly/vue-mapping package, and use individual .vue components from it
+* Initiate the Vue instance and Vuex store, import the @phila/vue-mapping package, and use individual .vue components from it
 
 ## Components
 
