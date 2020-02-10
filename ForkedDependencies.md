@@ -21,8 +21,8 @@ These packages include:
 |---|---|---|
 |[esri-leaflet-legend](https://github.com/CityOfPhiladelphia/esri-leaflet-legend)|May 5, 2019|July 4, 2017|
 |[leaflet-measure](https://github.com/CityOfPhiladelphia/leaflet-measure)|March 20, 2019|April 8, 2018|
-|[leaflet-vector-icon](https://github.com/CityOfPhiladelphia/leaflet-vector-icon)|||
-|[L.esri.WebMap](https://github.com/CityOfPhiladelphia/L.esri.WebMap)|||
+|[leaflet-vector-icon](https://github.com/CityOfPhiladelphia/leaflet-vector-icon)|March 20, 2019|Oct 20, 2016|
+|[L.esri.WebMap](https://github.com/CityOfPhiladelphia/L.esri.WebMap)|Oct 22, 2019|May 11, 2018 but mostly idle since 2016|
 |[Leaflet.PointInPolygon](https://github.com/CityOfPhiladelphia/Leaflet.PointInPolygon)|||
 |[SDLeafletDraw](https://github.com/CityOfPhiladelphia/SDLeafletDraw)|||
 
