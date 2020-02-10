@@ -17,12 +17,14 @@ We therefore put the latest commits we make directly into package.json files so 
 
 These packages include:
 
-* [esri-leaflet-legend](https://github.com/CityOfPhiladelphia/esri-leaflet-legend)
-* [leaflet-measure](https://github.com/CityOfPhiladelphia/leaflet-measure)
-* [leaflet-vector-icon](https://github.com/CityOfPhiladelphia/leaflet-vector-icon)
-* [L.esri.WebMap](https://github.com/CityOfPhiladelphia/L.esri.WebMap)
-* [Leaflet.PointInPolygon](https://github.com/CityOfPhiladelphia/Leaflet.PointInPolygon)
-* [SDLeafletDraw](https://github.com/CityOfPhiladelphia/SDLeafletDraw)
+|package|last updated|
+|---|---|
+|[esri-leaflet-legend](https://github.com/CityOfPhiladelphia/esri-leaflet-legend)||
+|[leaflet-measure](https://github.com/CityOfPhiladelphia/leaflet-measure)||
+|[leaflet-vector-icon](https://github.com/CityOfPhiladelphia/leaflet-vector-icon)||
+|[L.esri.WebMap](https://github.com/CityOfPhiladelphia/L.esri.WebMap)||
+|[Leaflet.PointInPolygon](https://github.com/CityOfPhiladelphia/Leaflet.PointInPolygon)||
+|[SDLeafletDraw](https://github.com/CityOfPhiladelphia/SDLeafletDraw)||
 
 The next ones are dependencies of [L.esri.WebMap](https://github.com/CityOfPhiladelphia/L.esri.WebMap):
 
