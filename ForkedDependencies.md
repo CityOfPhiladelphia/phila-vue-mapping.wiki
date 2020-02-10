@@ -28,8 +28,10 @@ These packages include:
 
 The next ones are dependencies of [L.esri.WebMap](https://github.com/CityOfPhiladelphia/L.esri.WebMap):
 
-* [esri-leaflet-vector](https://github.com/CityOfPhiladelphia/esri-leaflet-vector)
-* [leaflet-omnivore](https://github.com/CityOfPhiladelphia/leaflet-omnivore)
+|package|last updated|
+|---|---|
+|[esri-leaflet-vector](https://github.com/CityOfPhiladelphia/esri-leaflet-vector)||
+|[leaflet-omnivore](https://github.com/CityOfPhiladelphia/leaflet-omnivore)||
 
 This is not an official fork, but we took the minimized cyclomedia code and put it in github and aws.  We had to do this
 because we found that the leaflet map would not be pannable on an iphone or ipad unless we did.
