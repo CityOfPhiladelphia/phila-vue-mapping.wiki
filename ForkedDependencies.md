@@ -17,21 +17,21 @@ We therefore put the latest commits we make directly into package.json files so 
 
 These packages include:
 
-|package|our last update|last updated previous to our fork|
-|---|---|---|
-|[esri-leaflet-legend](https://github.com/CityOfPhiladelphia/esri-leaflet-legend)|May 5, 2019|July 4, 2017|
-|[leaflet-measure](https://github.com/CityOfPhiladelphia/leaflet-measure)|March 20, 2019|April 8, 2018|
-|[leaflet-vector-icon](https://github.com/CityOfPhiladelphia/leaflet-vector-icon)|March 20, 2019|Oct 20, 2016|
-|[L.esri.WebMap](https://github.com/CityOfPhiladelphia/L.esri.WebMap)|Oct 22, 2019|May 11, 2018 but mostly idle since 2016|
-|[Leaflet.PointInPolygon](https://github.com/CityOfPhiladelphia/Leaflet.PointInPolygon)|||
-|[SDLeafletDraw](https://github.com/CityOfPhiladelphia/SDLeafletDraw)|||
+|package|our last update|last updated previous to our fork|stars|
+|---|---|---|---|
+|[esri-leaflet-legend](https://github.com/CityOfPhiladelphia/esri-leaflet-legend)|May 5, 2019|Jul 4, 2017||
+|[leaflet-measure](https://github.com/CityOfPhiladelphia/leaflet-measure)|Mar 20, 2019|Apr 8, 2018||
+|[leaflet-vector-icon](https://github.com/CityOfPhiladelphia/leaflet-vector-icon)|Mar 20, 2019|Oct 20, 2016||
+|[L.esri.WebMap](https://github.com/CityOfPhiladelphia/L.esri.WebMap)|Oct 22, 2019|May 11, 2018, but mostly idle since 2016||
+|[Leaflet.PointInPolygon](https://github.com/CityOfPhiladelphia/Leaflet.PointInPolygon)|Apr 24, 2019|Feb 27, 2017||
+|[SDLeafletDraw](https://github.com/CityOfPhiladelphia/SDLeafletDraw)|Dec 23, 2019|May 10, 2018||
 
 The next ones are dependencies of [L.esri.WebMap](https://github.com/CityOfPhiladelphia/L.esri.WebMap):
 
-|package|our last update|last updated previous to our fork|
-|---|---|---|
-|[esri-leaflet-vector](https://github.com/CityOfPhiladelphia/esri-leaflet-vector)|||
-|[leaflet-omnivore](https://github.com/CityOfPhiladelphia/leaflet-omnivore)|||
+|package|our last update|last updated previous to our fork|stars|
+|---|---|---|---|
+|[esri-leaflet-vector](https://github.com/CityOfPhiladelphia/esri-leaflet-vector)|Mar 20, 2019|Feb 6, 2019||
+|[leaflet-omnivore](https://github.com/CityOfPhiladelphia/leaflet-omnivore)|Apr 29, 2019|Mar 20, 2017||
 
 This is not an official fork, but we took the minimized cyclomedia code and put it in github and aws.  We had to do this
 because we found that the leaflet map would not be pannable on an iphone or ipad unless we did.
