@@ -17,9 +17,9 @@ We therefore put the latest commits we make directly into package.json files so 
 
 These packages include:
 
-|package|last updated|
+|package|last updated previous to our fork|
 |---|---|
-|[esri-leaflet-legend](https://github.com/CityOfPhiladelphia/esri-leaflet-legend)||
+|[esri-leaflet-legend](https://github.com/CityOfPhiladelphia/esri-leaflet-legend)|July 4, 2017|
 |[leaflet-measure](https://github.com/CityOfPhiladelphia/leaflet-measure)||
 |[leaflet-vector-icon](https://github.com/CityOfPhiladelphia/leaflet-vector-icon)||
 |[L.esri.WebMap](https://github.com/CityOfPhiladelphia/L.esri.WebMap)||
@@ -28,7 +28,7 @@ These packages include:
 
 The next ones are dependencies of [L.esri.WebMap](https://github.com/CityOfPhiladelphia/L.esri.WebMap):
 
-|package|last updated|
+|package|last updated previous to our fork|
 |---|---|
 |[esri-leaflet-vector](https://github.com/CityOfPhiladelphia/esri-leaflet-vector)||
 |[leaflet-omnivore](https://github.com/CityOfPhiladelphia/leaflet-omnivore)||
