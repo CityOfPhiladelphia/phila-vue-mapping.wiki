@@ -19,7 +19,7 @@ These packages include:
 
 |package|our last update|last updated previous to our fork|stars|
 |---|---|---|---|
-|[esri-leaflet-legend](https://github.com/CityOfPhiladelphia/esri-leaflet-legend)|May 5, 2019|Jul 4, 2017|15|
+|[esri-leaflet-legend](https://github.com/CityOfPhiladelphia/mapboard/wiki/esri-leaflet-legend)[github](https://github.com/CityOfPhiladelphia/esri-leaflet-legend)|May 5, 2019|Jul 4, 2017|15|
 |[leaflet-measure](https://github.com/CityOfPhiladelphia/leaflet-measure)|Mar 20, 2019|Apr 8, 2018|194|
 |[leaflet-vector-icon](https://github.com/CityOfPhiladelphia/leaflet-vector-icon)|Mar 20, 2019|Oct 20, 2016|112|
 |[L.esri.WebMap](https://github.com/CityOfPhiladelphia/L.esri.WebMap)|Oct 22, 2019|May 11, 2018, but mostly idle since 2016|12|
