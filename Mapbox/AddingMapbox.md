@@ -5,4 +5,4 @@
 
 Advantages:
 
-* 
+An article about improved performance - http://kuanbutts.com/2019/08/31/mbgl-vs-leaflet/
