@@ -76,4 +76,8 @@ Instructions for using the pvm Store are [here](https://github.com/CityOfPhilade
 
 ## Dependencies
 
-check out more info about forked dependencies [here](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/ForkedDependencies)
+Check out more info about forked dependencies [here](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/ForkedDependencies)
+
+## Adding Mapbox maps
+
+We are compiling information [here](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/AddingMapbox) about adding mapbox components to phila-vue-mapping
