@@ -2,7 +2,7 @@
 
 ## Forked Dependencies
 
-There are many packages we use to make phila-vue-mapping work, but for one of a number of reasons,
+There are many packages we use to make phila-vue-mapping work that, for one of a number of reasons,
 there is no released version of the package that works any more.
 
 The reasons this might have happened include:
