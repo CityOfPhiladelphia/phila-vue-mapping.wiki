@@ -3,4 +3,4 @@
 
 ## esri-leaflet-legend
 
-[!](https://mapboard-images.s3.amazonaws.com/phila-vue-mapping/ForkedDependencies/EsriLeafletLegend_01.JPG)
+![](https://mapboard-images.s3.amazonaws.com/phila-vue-mapping/ForkedDependencies/EsriLeafletLegend_01.JPG)
