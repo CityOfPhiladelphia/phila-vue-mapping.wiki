@@ -31,7 +31,7 @@ The next ones are dependencies of [L.esri.WebMap](https://github.com/CityOfPhila
 |package|our last update|last updated previous to our fork|stars|
 |---|---|---|---|
 |[esri-leaflet-vector](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/esri-leaflet-vector) - see on [github](https://github.com/CityOfPhiladelphia/esri-leaflet-vector)|Mar 20, 2019|Feb 6, 2019|25|
-|[leaflet-omnivore](https://github.com/CityOfPhiladelphia/leaflet-omnivore)|Apr 29, 2019|Mar 20, 2017|491|
+|[leaflet-omnivore](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/leaflet-omnivore) - see on [github](https://github.com/CityOfPhiladelphia/leaflet-omnivore)|Apr 29, 2019|Mar 20, 2017|491|
 
 This is not an official fork, but we took the minimized cyclomedia code and put it in github and aws.  We had to do this
 because we found that the leaflet map would not be pannable on an iphone or ipad unless we did.
