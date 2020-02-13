@@ -24,8 +24,11 @@ Mapbox' info on raster tiles is [here](https://docs.mapbox.com/mapbox-gl-js/exam
 
 ### Strategy
 
-A set of components could be added to phila-vue-mapping which would not *replace* the leaflet components outright.  A very preliminary [MbMap.vue file](https://github.com/CityOfPhiladelphia/phila-vue-mapping/blob/mapbox-test/src/mapbox/MbMap.vue) has been created.  Components corresponding for many Mapbox GL JS elements would be created.
+1. A set of components could be added to phila-vue-mapping which would not *replace* the leaflet components outright.  A very preliminary [MbMap.vue file](https://github.com/CityOfPhiladelphia/phila-vue-mapping/blob/mapbox-test/src/mapbox/MbMap.vue) has been created.  Components corresponding for many Mapbox GL JS elements would be created.
 
-The following  
+2. Substitutes for these [Forked Dependencies](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/ForkedDependencies), used by mapboard, should be prioritized:
 
-As they are tested and mature, a branch of mapboard could include a mapbox map instead of a leaflet map.
+* [leaflet-vector-icon](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/leaflet-vector-icon)
+* [leaflet-measure](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/leaflet-measure)
+
+3. As the components and plugin substitutes are tested and mature, a branch of mapboard could include a mapbox map instead of a leaflet map.
