@@ -12,7 +12,7 @@ From the [Mapbox GJ JS site](https://docs.mapbox.com/mapbox-gl-js/api/):
 
 2. Reduce reliance on externally developed *leaflet* plugins (which using Leaflet requires), which often have to be [forked](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/ForkedDependencies).
 
-  Note, we might end up increasing reliance on *mapbox gl* plugins, like [mapbox-gl-draw](https://github.com/mapbox/mapbox-gl-draw), but plugins like this are not actually externally developed, and that one is extremely up to date.
+    Note, we might end up increasing reliance on *mapbox gl* plugins, like [mapbox-gl-draw](https://github.com/mapbox/mapbox-gl-draw), but plugins like this are not actually externally developed, and that one is extremely up to date.
 
 3. Things WebGL allows, like tilting the map.
 
