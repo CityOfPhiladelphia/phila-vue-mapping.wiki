@@ -84,4 +84,4 @@ Check out more info about vector tiles [here](https://github.com/CityOfPhiladelp
 
 ## Adding Mapbox GL components
 
-We are compiling information [here](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/Mapbox-GLJS) about adding [Mapbox GL JS](https://docs.mapbox.com/mapbox-gl-js/api/) components to phila-vue-mapping
+We are compiling information [here](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/Mapbox-GL-JS) about adding [Mapbox GL JS](https://docs.mapbox.com/mapbox-gl-js/api/) components to phila-vue-mapping
