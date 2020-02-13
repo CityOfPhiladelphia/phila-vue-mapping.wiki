@@ -22,7 +22,7 @@ Handling vector tiles in phila-vue-mapping is needed, as the Streets Dept. worke
 
 ![](https://mapboard-images.s3.amazonaws.com/phila-vue-mapping/MapboxDevelopment/vector-tile-error.JPG)
 
-## Options for handling Vector Tiles
+## Options for handling Vector Tiles in a web map
 
 ### Leaflet
 
