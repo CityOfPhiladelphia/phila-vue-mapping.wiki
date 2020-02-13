@@ -74,7 +74,7 @@ Pictometry:
 
 Instructions for using the pvm Store are [here](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/Store)
 
-## Dependencies
+## Forked Dependencies
 
 Check out more info about forked dependencies [here](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/ForkedDependencies)
 
