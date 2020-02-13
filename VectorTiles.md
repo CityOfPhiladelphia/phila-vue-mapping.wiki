@@ -7,6 +7,10 @@ Handling vector tiles is needed, as Streets has worked with ESRI to create [this
 
 ![](https://mapboard-images.s3.amazonaws.com/phila-vue-mapping/MapboxDevelopment/vector-tile-error.JPG)
 
-Using the plugin [Leaflet.VectorGrid](https://www.npmjs.com/package/leaflet.vectorgrid), [an example site](http://leaflet-vector-tile-development.s3-website-us-east-1.amazonaws.com/) was set up to prove that Leaflet can handle vector tiles.
+Using the plugin [Leaflet.VectorGrid](https://www.npmjs.com/package/leaflet.vectorgrid), this [example site](http://leaflet-vector-tile-development.s3-website-us-east-1.amazonaws.com/) was set up to prove that Leaflet can handle vector tiles.
+
+No styling originally went into the site, leaving it looking like this:
 
 ![](https://mapboard-images.s3.amazonaws.com/phila-vue-mapping/VectorTiles/vector-tiles.JPG)
+
+Using
