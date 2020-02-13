@@ -10,7 +10,9 @@ From the [Mapbox GJ JS site](https://docs.mapbox.com/mapbox-gl-js/api/):
 
 1. Future proofing the City of Philadelphia's webmapping system to be ready as the City of Philadelphia moves toward use of [vector tiles](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/VectorTiles).  Here is an article about improved performance for vector tiles - http://kuanbutts.com/2019/08/31/mbgl-vs-leaflet/.
 
-2. Reduce reliance on externally developed plugins (which using Leaflet requires), which often have to be [forked](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/ForkedDependencies).
+2. Reduce reliance on externally developed *leaflet* plugins (which using Leaflet requires), which often have to be [forked](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/ForkedDependencies).
+
+Note, we might end up increasing reliance on *mapbox gl* plugins, like [mapbox-gl-draw](https://github.com/mapbox/mapbox-gl-draw), but plugins like this are not actually externally developed, and that one is extremely up to date.
 
 3. Things WebGL allows, like tilting the map.
 
