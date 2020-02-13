@@ -10,3 +10,5 @@ From the [Mapbox GJ JS site](https://docs.mapbox.com/mapbox-gl-js/api/):
 So the biggest reason to move to it would be for future proofing our webmapping system to be ready as the City of Philadelphia moves toward use of vector tiles.  Here is an article about improved performance for vector tiles - http://kuanbutts.com/2019/08/31/mbgl-vs-leaflet/
 
 An example site for development has been set up [here](http://mapbox-development.s3-website-us-west-1.amazonaws.com/).
+
+![](https://mapboard-images.s3.amazonaws.com/phila-vue-mapping/MapboxDevelopment/mapbox-development-site.JPG)
