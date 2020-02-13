@@ -46,7 +46,7 @@ Mapbox' info on raster tiles is [here](https://docs.mapbox.com/mapbox-gl-js/exam
 
 |plugin|mapbox gl substitute|
 |---|---|
-|SDLeafletDraw|[mapbox-gl-draw](https://github.com/mapbox/mapbox-gl-draw), [show drawn polygon example](https://docs.mapbox.com/mapbox-gl-js/example/mapbox-gl-draw/)|
+|[SDLeafletDraw](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/sdleafletdraw)|[mapbox-gl-draw](https://github.com/mapbox/mapbox-gl-draw), [show drawn polygon example](https://docs.mapbox.com/mapbox-gl-js/example/mapbox-gl-draw/)|
 
 6. [layerboard](https://github.com/CityOfPhiladelphia/layerboard) using a mapbox map would be the hardest, as a ton of work was already put into making the forked plugin [L.esri.WebMap](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/l-esri-webmap), and some of its dependencies, work for us.
 
