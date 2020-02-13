@@ -78,6 +78,10 @@ Instructions for using the pvm Store are [here](https://github.com/CityOfPhilade
 
 Check out more info about forked dependencies [here](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/ForkedDependencies)
 
+## Adding Vector Tiles
+
+Check out more info about vector tiles [here](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/VectorTiles)
+
 ## Adding Mapbox GL components
 
 We are compiling information [here](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/AddingMapbox) about adding [Mapbox GL JS](https://docs.mapbox.com/mapbox-gl-js/api/) components to phila-vue-mapping
