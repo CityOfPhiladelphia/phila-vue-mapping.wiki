@@ -28,7 +28,11 @@ Handling vector tiles in phila-vue-mapping is needed, as the Streets Dept. worke
 
 Using the plugin [Leaflet.VectorGrid](https://www.npmjs.com/package/leaflet.vectorgrid), this [example site](http://leaflet-vector-tile-development.s3-website-us-east-1.amazonaws.com/) (see in [github](https://github.com/CityOfPhiladelphia/leaflet-vector-tile-development)) was set up to prove that Leaflet can handle vector tiles.
 
-Note, that plugin seems to be fairly currently worked on in [github](https://github.com/Leaflet/Leaflet.VectorGrid) (last commit was Nov 29, 2019), but not frequently worked on.
+Note, the Leaflet.VectorGrid plugin was recommended by the [official Leaflet plugins page](https://leafletjs.com/plugins.html).
+
+![](https://mapboard-images.s3.amazonaws.com/phila-vue-mapping/VectorTiles/leaflet-page.JPG)
+
+It seems to be fairly currently worked on in [github](https://github.com/Leaflet/Leaflet.VectorGrid) (last commit was Nov 29, 2019), but not frequently worked on.
 
 No styling originally went into the site, leaving it looking like this:
 
