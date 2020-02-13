@@ -27,7 +27,7 @@ Mapbox' info on raster tiles is [here](https://docs.mapbox.com/mapbox-gl-js/exam
 
 ![](https://mapboard-images.s3.amazonaws.com/phila-vue-mapping/MapboxDevelopment/mapbox-development-site.JPG)
 
-### Strategy
+### Potential Strategy for using Mapbox GL JS
 
 1. A set of components could be added to phila-vue-mapping which would not *replace* the leaflet components outright.  A very preliminary [MbMap.vue file](https://github.com/CityOfPhiladelphia/phila-vue-mapping/blob/mapbox-test/src/mapbox/MbMap.vue) has been created.  Components corresponding for many Mapbox GL JS elements would be created, as was done for Leaflet.
 
@@ -38,10 +38,16 @@ Mapbox' info on raster tiles is [here](https://docs.mapbox.com/mapbox-gl-js/exam
 |[leaflet-vector-icon](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/leaflet-vector-icon)|[icon example](https://docs.mapbox.com/mapbox-gl-js/example/add-image/), [generated icon example](https://docs.mapbox.com/mapbox-gl-js/example/add-image-generated/)|
 |[leaflet-measure](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/leaflet-measure)|[measure distances example](https://docs.mapbox.com/mapbox-gl-js/example/measure/)|
 
-3. As the components and plugin substitutes are tested and mature, a branch of mapboard could include a mapbox gl map instead of a leaflet map.
+3. As the components and plugin substitutes are tested and mature, a branch of [mapboard](https://github.com/CityOfPhiladelphia/mapboard) could include a mapbox gl map instead of a leaflet map.
 
-4. Branches of pinboard and viewerboard could do the same.
+4. Branches of [pinboard](https://github.com/CityOfPhiladelphia/pinboard) and [viewerboard](https://github.com/CityOfPhiladelphia/viewerboard) could do the same.
 
-5. Layerboard using a mapbox map would be the hardest, as a ton of work was put into making the forked plugin [L.esri.WebMap](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/l-esri-webmap), and some of its dependencies, work for us.
+5. [Property Data Explorer](https://github.com/CityOfPhiladelphia/property-data-explorer) could be transitioned to mapbox if the following plugin was replaced:
 
-6. It may be possible to leave the frameworks the option of continuing to work with leaflet maps, which they work with mapbox gl maps - which kind of mapping tech could maybe be a parameter that a use puts in.
+|plugin|mapbox gl substitute|
+|---|---|
+|SDLeafletDraw|[mapbox-gl-draw](https://github.com/mapbox/mapbox-gl-draw), [show drawn polygon example](https://docs.mapbox.com/mapbox-gl-js/example/mapbox-gl-draw/)|
+
+6. [layerboard](https://github.com/CityOfPhiladelphia/layerboard) using a mapbox map would be the hardest, as a ton of work was already put into making the forked plugin [L.esri.WebMap](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/l-esri-webmap), and some of its dependencies, work for us.
+
+7. It may be possible to leave the frameworks the option of continuing to work with leaflet maps, which they work with mapbox gl maps - which kind of mapping tech could maybe be a parameter that a use puts in.
