@@ -24,11 +24,21 @@ Mapbox' info on raster tiles is [here](https://docs.mapbox.com/mapbox-gl-js/exam
 
 ### Strategy
 
-1. A set of components could be added to phila-vue-mapping which would not *replace* the leaflet components outright.  A very preliminary [MbMap.vue file](https://github.com/CityOfPhiladelphia/phila-vue-mapping/blob/mapbox-test/src/mapbox/MbMap.vue) has been created.  Components corresponding for many Mapbox GL JS elements would be created.
+1. A set of components could be added to phila-vue-mapping which would not *replace* the leaflet components outright.  A very preliminary [MbMap.vue file](https://github.com/CityOfPhiladelphia/phila-vue-mapping/blob/mapbox-test/src/mapbox/MbMap.vue) has been created.  Components corresponding for many Mapbox GL JS elements would be created, as was done for Leaflet.
 
 2. Substitutes for these [Forked Dependencies](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/ForkedDependencies), used by mapboard, should be prioritized:
 
-* [leaflet-vector-icon](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/leaflet-vector-icon)
-* [leaflet-measure](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/leaflet-measure)
+|plugin|mapbox gl substitute|
+|---|---|
+|[leaflet-vector-icon](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/leaflet-vector-icon)|[icon example](https://docs.mapbox.com/mapbox-gl-js/example/add-image/), [generated icon example](https://docs.mapbox.com/mapbox-gl-js/example/add-image-generated/)|
+|[leaflet-measure](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/leaflet-measure)|[measure distances example](https://docs.mapbox.com/mapbox-gl-js/example/measure/)|
 
-3. As the components and plugin substitutes are tested and mature, a branch of mapboard could include a mapbox map instead of a leaflet map.
+This is a big unknown
+
+3. As the components and plugin substitutes are tested and mature, a branch of mapboard could include a mapbox gl map instead of a leaflet map.
+
+4. Branches of pinboard and viewerboard could do the same.
+
+5. Layerboard using a mapbox map would be the hardest, as a ton of work was put into making the forked plugin [L.esri.WebMap](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/l-esri-webmap), and some of its dependencies, work for us.
+
+6. It may be possible to leave the frameworks the option of continuing to work with leaflet maps, which they work with mapbox gl maps - which kind of mapping tech could maybe be a parameter that a use puts in.
