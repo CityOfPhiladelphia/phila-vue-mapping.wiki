@@ -12,6 +12,11 @@ From the [Mapbox GJ JS site](https://docs.mapbox.com/mapbox-gl-js/api/):
 
 2. Reduce reliance on externally developed plugins (which using Leaflet requires), which often have to be [forked](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/ForkedDependencies).
 
+3. Things WebGL allows, like tilting the map.
+
+![](https://mapboard-images.s3.amazonaws.com/phila-vue-mapping/MapboxDevelopment/mapbox-development-site-down.JPG)
+![](https://mapboard-images.s3.amazonaws.com/phila-vue-mapping/MapboxDevelopment/mapbox-development-site-tilt.JPG)
+
 ### Example
 
 An example site for development has been set up [here](http://mapbox-development.s3-website-us-west-1.amazonaws.com/) (see in [github](https://github.com/CityOfPhiladelphia/mapbox-development)).
@@ -32,8 +37,6 @@ Mapbox' info on raster tiles is [here](https://docs.mapbox.com/mapbox-gl-js/exam
 |---|---|
 |[leaflet-vector-icon](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/leaflet-vector-icon)|[icon example](https://docs.mapbox.com/mapbox-gl-js/example/add-image/), [generated icon example](https://docs.mapbox.com/mapbox-gl-js/example/add-image-generated/)|
 |[leaflet-measure](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/leaflet-measure)|[measure distances example](https://docs.mapbox.com/mapbox-gl-js/example/measure/)|
-
-This is a big unknown
 
 3. As the components and plugin substitutes are tested and mature, a branch of mapboard could include a mapbox gl map instead of a leaflet map.
 
