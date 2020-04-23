@@ -23,6 +23,19 @@ In a project that USES pvm, you would:
 
 ## Components
 
+Mapbox:
+
+* [GlMap](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/GlMap)
+* [CanvasLayer](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/CanvasLayer)
+* [GeojsonLayer](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/GeojsonLayer)
+* [ImageLayer](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/ImageLayer)
+* [RasterLayer](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/RasterLayer)
+* [VectorLayer](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/VectorLayer)
+* [VideoLayer](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/VideoLayer)
+* [CircleMarker](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/MglCircleMarker)
+* [Marker](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/MglMarker)
+* [Popup](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/MglPopup)
+
 Leaflet:
 
 * [Map_](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/Map_)
